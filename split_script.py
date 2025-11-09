@@ -175,7 +175,7 @@ if __name__ == "__main__":
             all_phrases_with_flag.extend(phrases_with_flag)
 
     # 4. 合并相邻的由逗号分隔且合并后不超过MAX的短语
-    merged_phrases = []
+    merged_phrases_with_flag = []
     i = 0
     while i < len(all_phrases_with_flag):
         phrase, is_comma = all_phrases_with_flag[i]
@@ -187,25 +187,45 @@ if __name__ == "__main__":
                     merged_phrase = phrase + ' ' + next_phrase
                 else:
                     merged_phrase = phrase + ', ' + next_phrase
-                merged_phrases.append(merged_phrase)
+                merged_phrases_with_flag.append(
+                    (merged_phrase, True))  # 合并后的仍为comma
                 i += 2  # 跳过下一个
                 continue
-        merged_phrases.append(phrase)
+        merged_phrases_with_flag.append((phrase, is_comma))
         i += 1
 
     # 清理多余的逗号和空格
-    all_phrases = [re.sub(r',+', ',', p.strip())
-                   for p in merged_phrases if p.strip()]
+    all_phrases_with_flag = [(re.sub(r',+', ',', p.strip()), f)
+                             for p, f in merged_phrases_with_flag if p.strip()]
+
+    # 提取短语列表
+    all_phrases = [p for p, f in all_phrases_with_flag]
 
     # 计算总字符数
     total_chars = sum(len(p) for p in all_phrases)
-
-    # 计算时间
     num_phrases = len(all_phrases)
-    if num_phrases > 1:
-        reading_time = TOTAL_TIME - (num_phrases - 1) * 1  # 每个换行符空1s
-    else:
-        reading_time = TOTAL_TIME
+
+    # 计算间隔列表
+    intervals = []
+    for i in range(len(all_phrases) - 1):
+        phrase = all_phrases[i]
+        next_phrase = all_phrases[i+1]
+        if phrase.endswith(('.', '!', '?')) or next_phrase.startswith(('.', '!', '?')):
+            intervals.append(1.0)
+        else:
+            current_is_comma = all_phrases_with_flag[i][1]
+            next_is_comma = all_phrases_with_flag[i+1][1]
+            if current_is_comma or next_is_comma:
+                intervals.append(0.5)
+            else:
+                intervals.append(0.0)
+    intervals.append(0.0)  # 最后一条
+
+    # 计算总间隔时间
+    total_intervals = sum(intervals)
+
+    # 计算阅读时间
+    reading_time = TOTAL_TIME - total_intervals
 
     if reading_time <= 0:
         print("警告：总时间太短，无法分配给所有句子。")
@@ -228,9 +248,7 @@ if __name__ == "__main__":
         srt_content.append(phrase)
         srt_content.append("")
 
-        current_time = end + 1.0  # 每个换行符空1s
-
-    # 写入SRT文件
+        current_time = end + intervals[i-1]    # 写入SRT文件
     with open('output.srt', 'w', encoding='utf-8') as f:
         f.write('\n'.join(srt_content))
 
