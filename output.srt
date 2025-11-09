@@ -1,0 +1,291 @@
+1
+00:00:00.000 --> 00:00:01.266
+1., Roof Space Storage Compartments:
+
+2
+00:00:02.266 --> 00:00:04.271
+a) One storage compartment on each side of the roof rack,
+
+3
+00:00:05.271 --> 00:00:07.417
+responsible for storage and providing an awning respectively.
+
+4
+00:00:08.417 --> 00:00:12.497
+They feature a symmetrical aerodynamic design to minimize additional drag imposed on the vehicle body during travel.
+
+5
+00:00:13.497 --> 00:00:16.522
+b) Buckles, ratchets, ball lock pins and detent balls assembles quick release systems,
+
+6
+00:00:17.522 --> 00:00:19.668
+which greatly facilitate safety and ease of use for the user.
+
+7
+00:00:20.668 --> 00:00:23.482
+c) Enables stable, steady and separated storage from trunk of long objects (e.g.
+
+8
+00:00:24.482 --> 00:00:25.643
+fishing rods and trekking poles).
+
+9
+00:00:26.643 --> 00:00:28.437
+d) Provides a portable and easy-to-use side awning,
+
+10
+00:00:29.437 --> 00:00:32.427
+highly integrated and allowing adjustment of the awning's extension length as needed.
+
+11
+00:00:33.427 --> 00:00:36.803
+e) Optional support poles can ensure awning stability in high winds or during sudden heavy rain.
+
+12
+00:00:37.803 --> 00:00:41.391
+f) Ample room for expansion, allowing for future development of a motorized remote-controlled version.
+
+13
+00:00:42.391 --> 00:00:43.693
+2., Trunk Storage Space Optimization:
+
+14
+00:00:44.693 --> 00:00:49.582
+a) Adds a foldable partition (extendable and fixed via ratchet adjustment) to better separate the gap between the trunk and the rear seats,
+
+15
+00:00:50.582 --> 00:00:54.275
+preventing safety hazards caused by medium or large luggage intruding into passenger seats during travel.
+
+16
+00:00:55.275 --> 00:00:58.934
+The partition boards are connected with ball lock pins that assures pin-in hole assembly between boards,
+
+17
+00:00:59.934 --> 00:01:01.868
+allowing further connections or substitution of boards.
+
+18
+00:01:02.868 --> 00:01:05.682
+It is now fixed onto the trunk by friction from pressing against trunk interior,
+
+19
+00:01:06.682 --> 00:01:08.019
+and braced forces from the rear seats.
+
+20
+00:01:09.019 --> 00:01:13.205
+If possible, shallow pockets or recesses installed on the sides of the trunk will make it safer and much more reliable.
+
+21
+00:01:14.205 --> 00:01:19.340
+b) Configures two multi-section telescopic poles that press against and secure a biodegradable plastic film (covering the trunk surface to prevent
+
+22
+00:01:20.340 --> 00:01:21.888
+dirt) by bracing against the trunk interior.
+
+23
+00:01:22.888 --> 00:01:27.531
+Buttons for the film fixation and slot for poles on both top and bottom of the interior of trunk is preferred but not yet necessary.
+
+24
+00:01:28.531 --> 00:01:31.837
+c) Each telescopic pole can be separated into a pair of rods capable of independent extension.
+
+25
+00:01:32.837 --> 00:01:34.983
+Combined with kits featuring similarly designed detent balls,
+
+26
+00:01:35.983 --> 00:01:37.425
+they can achieve corresponding functions:
+
+27
+00:01:38.425 --> 00:01:39.832
+i., Trekking pole (handle head and tip).
+
+28
+00:01:40.832 --> 00:01:45.968
+ii., A table featuring adjustable table length and height when combined with the partition (using the partition 's ball lock pins for connection).
+
+29
+00:01:46.968 --> 00:01:49.676
+iii., Support pole for reinforcing awning (extension connector head and tip).
+
+30
+00:01:50.676 --> 00:01:53.631
+These design schemes facilitate users’ will to get closer to or immerse into nature,
+
+31
+00:01:54.631 --> 00:01:56.882
+motivating and enhancing their wilderness adventure experiences.
+
+32
+00:01:57.882 --> 00:02:01.505
+Although the storage compartments do not involve any modifications to the vehicle's internal structure,
+
+33
+00:02:02.505 --> 00:02:05.284
+it will inevitably increase the vehicle's wind resistance and reduce its range.
+
+34
+00:02:06.284 --> 00:02:09.731
+Further modifying the aerodynamic layout of these compartments' surfaces can minimize this impact.
+
+35
+00:02:10.731 --> 00:02:13.932
+Most components in this scheme have a high degree of interchangeability or standardization.
+
+36
+00:02:14.932 --> 00:02:19.646
+For example, apart from the internal support panels used to realize their respective functions and the streamlined shells at the ends,
+
+37
+00:02:20.646 --> 00:02:23.108
+all parts of the roof compartments can be symmetrically replaced (e.g.
+
+38
+00:02:24.108 --> 00:02:25.515
+awning arms, base quick-release plates).
+
+39
+00:02:26.515 --> 00:02:30.736
+The aluminium square tubes and locating pins used for the telescopic poles are common standard parts and specifications,
+
+40
+00:02:31.736 --> 00:02:34.233
+requiring only minimal custom processing (drilling or welding) for use,
+
+41
+00:02:35.233 --> 00:02:36.957
+significantly reducing machining volume and cost.
+
+42
+00:02:37.957 --> 00:02:42.037
+Material, Certain manufacturing method and material can be specified according to requirements previously mentioned.
+
+43
+00:02:43.037 --> 00:02:44.479
+For the compartments with complex shapes,
+
+44
+00:02:45.479 --> 00:02:47.484
+almost all parts, except those involving fastener screws,
+
+45
+00:02:48.484 --> 00:02:50.454
+can be manufactured using 3D printing with ASA material.
+
+46
+00:02:51.454 --> 00:02:54.866
+ASA can withstand differing weather conditions and maintain physical strength regardless of time.
+
+47
+00:02:55.866 --> 00:02:58.363
+Compared to the complex systematic processing of metal or carbon fibre,
+
+48
+00:02:59.363 --> 00:03:00.946
+ASA material involves additive manufacturing,
+
+49
+00:03:01.946 --> 00:03:05.605
+resulting in lower overall environmental pollution due to fewer processing steps and raw material costs.
+
+50
+00:03:06.605 --> 00:03:08.398
+The partition can be made from almost any material,
+
+51
+00:03:09.398 --> 00:03:10.911
+but considering the balance between weight,
+
+52
+00:03:11.911 --> 00:03:14.162
+volume, and strength, wood panels are more likely a good choice,
+
+53
+00:03:15.162 --> 00:03:16.499
+with respect to environmental impacts.
+
+54
+00:03:17.499 --> 00:03:19.469
+To meet the lightweight requirements for trekking poles,
+
+55
+00:03:20.469 --> 00:03:25.569
+support poles are more likely to be manufactured from corrosion-resistant and lightweight metal materials like aluminium alloy for manufacturing.
+
+56
+00:03:26.569 --> 00:03:28.082
+However, after later strength verification,
+
+57
+00:03:29.082 --> 00:03:32.599
+the amount of material used for support poles could be reduced due to changes in configuration (e.g.
+
+58
+00:03:33.599 --> 00:03:35.182
+from a polygonal shape to a cylindrical one).
+
+59
+00:03:36.182 --> 00:03:37.835
+Most easily damaged components (various joints,
+
+60
+00:03:38.835 --> 00:03:43.584
+and parts like tips that are prone to wear due to their function) are modularly designed to allow replacement of only the damaged part,
+
+61
+00:03:44.584 --> 00:03:48.347
+reducing pollution and waste., This glamping modification plan embodies sustainability through its modular,
+
+62
+00:03:49.347 --> 00:03:50.860
+recyclable, and low-impact design approach.
+
+63
+00:03:51.860 --> 00:03:54.006
+Each structural component was selected to achieve durability.
+
+64
+00:03:55.006 --> 00:03:58.980
+The use of standardized parts reduces the need for specialized tooling and enables reuse across multiple modules,
+
+65
+00:03:59.980 --> 00:04:04.835
+decreasing production waste., The reduced overall mass with respect to appropriate material selection decreases the energy consumption for
+
+66
+00:04:05.835 --> 00:04:06.327
+manufacturing.
+
+67
+00:04:07.327 --> 00:04:10.387
+In addition, additive manufacturing minimizes excess material use and waste generation,
+
+68
+00:04:11.387 --> 00:04:13.885
+increasing both performance and environmental efficiency of components.
+
+69
+00:04:14.885 --> 00:04:16.397
+Overall, the plan integrates functionality,
+
+70
+00:04:17.397 --> 00:04:19.508
+safety, and ecological responsibility into a unified system.
+
+71
+00:04:20.508 --> 00:04:21.915
+With consideration on energy efficiency,
+
+72
+00:04:22.915 --> 00:04:24.498
+manufacturing impacts and material lifecycle,
+
+73
+00:04:25.498 --> 00:04:30.000
+this plan offers a glamorous solution that supports outdoor experiences while respecting and preserving the natural environment.
