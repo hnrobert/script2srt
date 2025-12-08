@@ -12,15 +12,32 @@ Text2SRT reads the text content from the `text.txt` file, intelligently splits i
 
 ## Installation
 
-No special installation required, just ensure Python 3.x is installed on the system.
+Install the package using pip:
+
+```bash
+pip install .
+```
+
+Or for development:
+
+```bash
+pip install -e .
+```
 
 ## Usage
 
 1. Place the script text to be converted into the `text.txt` file.
-2. Run the script:
+2. Run the script using one of the following methods:
 
    ```bash
-   python text2srt.py
+   # As a command
+   text2srt
+
+   # As a module
+   python -m text2srt
+
+   # Import and run
+   python -c "import text2srt; text2srt.main()"
    ```
 
 3. The generated SRT file will be saved in `output.srt`.

@@ -151,8 +151,7 @@ def format_time(seconds):
     return f"{hours:02d}:{minutes:02d}:{secs:06.3f}".replace('.', ',')
 
 
-# Main program
-if __name__ == "__main__":
+def main():
     # Read script content
     with open('text.txt', 'r', encoding='utf-8') as f:
         text = f.read()
@@ -257,3 +256,7 @@ if __name__ == "__main__":
     print(f"Total subtitles: {num_phrases}")
     print(f"Total characters: {total_chars}")
     print(f"Time per character: {char_time:.4f} seconds")
+
+
+if __name__ == "__main__":
+    main()
