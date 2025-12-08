@@ -1,43 +1,43 @@
 # Text2SRT
 
-一个简单的 Python 脚本，用于将文本脚本转换为 SRT 字幕文件。
+A simple Python script for converting text scripts to SRT subtitle files.
 
-## 功能描述
+## Features
 
-Text2SRT 读取 `text.txt` 文件中的文本内容，根据句子长度和标点符号智能分割成合适的字幕短语，并根据总时间（默认 270 秒）分配时间戳，生成标准的 SRT 字幕文件 `output.srt`。
+Text2SRT reads the text content from the `text.txt` file, intelligently splits it into suitable subtitle phrases based on sentence length and punctuation, and assigns timestamps based on the total time (default 60 seconds) to generate a standard SRT subtitle file `output.srt`.
 
-## 要求
+## Requirements
 
 - Python 3.x
 
-## 安装
+## Installation
 
-无需特殊安装，只需确保系统已安装 Python 3.x。
+No special installation required, just ensure Python 3.x is installed on the system.
 
-## 用法
+## Usage
 
-1. 将要转换的脚本文本放入 `text.txt` 文件中。
-2. 运行脚本：
+1. Place the script text to be converted into the `text.txt` file.
+2. Run the script:
 
    ```bash
    python text2srt.py
    ```
 
-3. 生成的 SRT 文件将保存在 `output.srt` 中。
+3. The generated SRT file will be saved in `output.srt`.
 
-## 配置
+## Configuration
 
-脚本中包含一些全局变量，可以根据需要修改：
+The script contains some global variables that can be modified as needed:
 
-- `TOTAL_TIME`: 总阅读时间（秒），默认 60 秒。
-- `MAX_SENTENCE_LENGTH`: 最大句子长度（字符数），默认 120。
-- `MIN_SENTENCE_LENGTH`: 最小句子长度（字符数），默认 30。
-- `ABBREVIATIONS`: 缩写列表，用于避免错误分割。
-- `CONJUNCTIONS`: 连词列表，用于分割长句子。
+- `TOTAL_TIME`: Total reading time (seconds), default 60 seconds.
+- `MAX_SENTENCE_LENGTH`: Maximum sentence length (characters), default 120.
+- `MIN_SENTENCE_LENGTH`: Minimum sentence length (characters), default 30.
+- `ABBREVIATIONS`: List of abbreviations to avoid incorrect splitting.
+- `CONJUNCTIONS`: List of conjunctions for splitting long sentences.
 
-## 示例
+## Example
 
-假设 `text.txt` 包含以下内容：
+Assuming `text.txt` contains the following content:
 
 ```text
 Hello world. This is a tool written in a couple of minutes for generating SRT subtitles.

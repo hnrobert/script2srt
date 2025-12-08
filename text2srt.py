@@ -1,29 +1,29 @@
 import re
 
-# 全局变量：设置整段脚本完全读完的时间（秒）
+# Global variable: Set the time (seconds) to finish reading the entire script
 TOTAL_TIME = 60
 
-# 句子长度限制
-MAX_SENTENCE_LENGTH = 120  # 最大字符数
-MIN_SENTENCE_LENGTH = 30   # 最小字符数
+# Sentence length limits
+MAX_SENTENCE_LENGTH = 120  # Maximum characters
+MIN_SENTENCE_LENGTH = 30   # Minimum characters
 
-# 缩写列表，用于忽略分割
+# List of abbreviations to ignore splitting
 ABBREVIATIONS = ['e.g.', 'i.e.', 'etc.', 'vs.',
                  'cf.', 'al.', 'Dr.', 'Mr.', 'Mrs.', 'Ms.']
 
-# 连词列表，用于分割长句子
+# List of conjunctions for splitting long sentences
 CONJUNCTIONS = ['and', 'or', 'but', 'with', 'for', 'so', 'because', 'although',
                 'while', 'since', 'if', 'then', 'as', 'by', 'in', 'on', 'at',
                 'to', 'from', 'of']
 
 
 def is_abbreviation_end(text):
-    """检查文本是否以缩写结尾"""
+    """Check if the text ends with an abbreviation"""
     return any(text.endswith(abbr) for abbr in ABBREVIATIONS)
 
 
 def split_by_period(text):
-    """按句号分割，但忽略缩写"""
+    """Split by period, but ignore abbreviations"""
     sentences = []
     parts = re.split(r'([.!?])', text)
 
@@ -31,9 +31,9 @@ def split_by_period(text):
     while i < len(parts):
         if i + 1 < len(parts):
             sentence = parts[i] + parts[i + 1]
-            # 检查是否是缩写
+            # Check if it's an abbreviation
             if is_abbreviation_end(sentence.strip()) and i + 2 < len(parts):
-                # 合并下一个句子
+                # Merge with the next sentence
                 sentence += ' ' + parts[i + 2]
                 if i + 3 < len(parts):
                     sentence += parts[i + 3]
@@ -52,7 +52,7 @@ def split_by_period(text):
 
 
 def split_by_comma(text):
-    """按逗号分割"""
+    """Split by comma"""
     parts = re.split(r'([,])', text)
     phrases = []
     for i in range(0, len(parts) - 1, 2):
@@ -64,7 +64,7 @@ def split_by_comma(text):
 
 
 def split_by_conjunction(text):
-    """按连词分割，从中间往两侧找最接近中间的连词"""
+    """Split by conjunction, finding the one closest to the middle"""
     words = text.split()
     if len(words) < 3:
         return None
@@ -73,7 +73,7 @@ def split_by_conjunction(text):
     best_index = -1
     min_distance = float('inf')
 
-    # 从中间往两侧找
+    # Search from middle outwards
     for i in range(len(words)):
         if words[i].lower() in CONJUNCTIONS:
             distance = abs(i - mid)
@@ -90,7 +90,7 @@ def split_by_conjunction(text):
 
 
 def split_by_middle(text):
-    """从中间按空格分割"""
+    """Split from the middle by spaces"""
     words = text.split()
     mid = len(words) // 2
     part1 = ' '.join(words[:mid])
@@ -99,69 +99,70 @@ def split_by_middle(text):
 
 
 def process_long_text(text):
-    """处理超长文本，返回 (phrase, is_comma_split) 列表"""
+    """Process long text, return list of (phrase, is_comma_split)"""
     if len(text) <= MAX_SENTENCE_LENGTH:
         return [(text, False)]
 
-    # 尝试按逗号分割
+    # Try splitting by comma
     comma_parts = split_by_comma(text)
     if len(comma_parts) > 1:
         result = []
         for part in comma_parts:
             if len(part) > MAX_SENTENCE_LENGTH:
-                # 递归处理超长部分
+                # Recursively process long parts
                 sub_result = process_long_part(part)
-                result.extend([(p, False) for p in sub_result])  # 子部分不是逗号分割的
+                # Sub-parts are not comma-split
+                result.extend([(p, False) for p in sub_result])
             else:
-                result.append((part, True))  # 标记为逗号分割
+                result.append((part, True))  # Mark as comma-split
         return result
 
-    # 没有逗号，尝试按连词分割
+    # No commas, try splitting by conjunction
     parts = process_long_part(text)
     return [(p, False) for p in parts]
 
 
 def process_long_part(text):
-    """处理没有逗号的超长文本"""
+    """Process long text without commas"""
     if len(text) <= MAX_SENTENCE_LENGTH:
         return [text]
 
-    # 尝试按连词分割
+    # Try splitting by conjunction
     conj_parts = split_by_conjunction(text)
     if conj_parts:
         result = []
         for part in conj_parts:
             if len(part) > MAX_SENTENCE_LENGTH:
-                # 按中间分割
+                # Split by middle
                 result.extend(split_by_middle(part))
             else:
                 result.append(part)
         return result
 
-    # 没有连词，按中间分割
+    # No conjunction, split by middle
     return split_by_middle(text)
 
 
 def format_time(seconds):
-    """格式化时间为SRT格式"""
+    """Format time to SRT format"""
     hours = int(seconds // 3600)
     minutes = int((seconds % 3600) // 60)
     secs = seconds % 60
     return f"{hours:02d}:{minutes:02d}:{secs:06.3f}".replace('.', ',')
 
 
-# 主程序
+# Main program
 if __name__ == "__main__":
-    # 读取脚本内容
+    # Read script content
     with open('text.txt', 'r', encoding='utf-8') as f:
         text = f.read()
 
-    # 1. 按换行符分割
+    # 1. Split by line breaks
     lines = text.split('\n')
 
     all_phrases_with_flag = []
 
-    # 2. 对每一行按句号分割
+    # 2. Split each line by period
     for line in lines:
         line = line.strip()
         if not line:
@@ -169,12 +170,12 @@ if __name__ == "__main__":
 
         sentences = split_by_period(line)
 
-        # 3. 对每个句子检查长度并分割
+        # 3. Check length and split each sentence
         for sentence in sentences:
             phrases_with_flag = process_long_text(sentence)
             all_phrases_with_flag.extend(phrases_with_flag)
 
-    # 4. 合并相邻的由逗号分隔且合并后不超过MAX的短语
+    # 4. Merge adjacent comma-split phrases if combined length <= MAX
     merged_phrases_with_flag = []
     i = 0
     while i < len(all_phrases_with_flag):
@@ -182,30 +183,30 @@ if __name__ == "__main__":
         if is_comma and i + 1 < len(all_phrases_with_flag) and not phrase.endswith('.'):
             next_phrase, next_is_comma = all_phrases_with_flag[i + 1]
             if next_is_comma and len(phrase + ', ' + next_phrase) <= MAX_SENTENCE_LENGTH:
-                # 合并
+                # Merge
                 if phrase.endswith(('.', '!', '?', ',')):
                     merged_phrase = phrase + ' ' + next_phrase
                 else:
                     merged_phrase = phrase + ', ' + next_phrase
                 merged_phrases_with_flag.append(
-                    (merged_phrase, True))  # 合并后的仍为comma
-                i += 2  # 跳过下一个
+                    (merged_phrase, True))  # Merged is still comma
+                i += 2  # Skip next
                 continue
         merged_phrases_with_flag.append((phrase, is_comma))
         i += 1
 
-    # 清理多余的逗号和空格
+    # Clean up extra commas and spaces
     all_phrases_with_flag = [(re.sub(r',+', ',', p.strip()), f)
                              for p, f in merged_phrases_with_flag if p.strip()]
 
-    # 提取短语列表
+    # Extract phrase list
     all_phrases = [p for p, f in all_phrases_with_flag]
 
-    # 计算总字符数
+    # Calculate total characters
     total_chars = sum(len(p) for p in all_phrases)
     num_phrases = len(all_phrases)
 
-    # 计算间隔列表
+    # Calculate interval list
     intervals = []
     for i in range(len(all_phrases) - 1):
         phrase = all_phrases[i]
@@ -219,22 +220,22 @@ if __name__ == "__main__":
                 intervals.append(0.5)
             else:
                 intervals.append(0.0)
-    intervals.append(0.0)  # 最后一条
+    intervals.append(0.0)  # Last one
 
-    # 计算总间隔时间
+    # Calculate total interval time
     total_intervals = sum(intervals)
 
-    # 计算阅读时间
+    # Calculate reading time
     reading_time = TOTAL_TIME - total_intervals
 
     if reading_time <= 0:
-        print("警告：总时间太短，无法分配给所有句子。")
-        reading_time = total_chars * 0.1  # 使用默认速度
+        print("Warning: Total time is too short to allocate to all sentences.")
+        reading_time = total_chars * 0.1  # Use default speed
 
-    # 每个字符的时间
+    # Time per character
     char_time = reading_time / total_chars if total_chars > 0 else 0
 
-    # 生成SRT内容
+    # Generate SRT content
     srt_content = []
     current_time = 0.0
 
@@ -248,11 +249,11 @@ if __name__ == "__main__":
         srt_content.append(phrase)
         srt_content.append("")
 
-        current_time = end + intervals[i-1]    # 写入SRT文件
+        current_time = end + intervals[i-1]    # Write to SRT file
     with open('output.srt', 'w', encoding='utf-8') as f:
         f.write('\n'.join(srt_content))
 
-    print(f"SRT文件已生成：output.srt")
-    print(f"共生成 {num_phrases} 条字幕")
-    print(f"总字符数：{total_chars}")
-    print(f"每字符时间：{char_time:.4f}秒")
+    print(f"SRT file generated: output.srt")
+    print(f"Total subtitles: {num_phrases}")
+    print(f"Total characters: {total_chars}")
+    print(f"Time per character: {char_time:.4f} seconds")
