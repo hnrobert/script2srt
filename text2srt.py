@@ -1,7 +1,7 @@
 import re
 
 # 全局变量：设置整段脚本完全读完的时间（秒）
-TOTAL_TIME = 270
+TOTAL_TIME = 60
 
 # 句子长度限制
 MAX_SENTENCE_LENGTH = 120  # 最大字符数
@@ -153,7 +153,7 @@ def format_time(seconds):
 # 主程序
 if __name__ == "__main__":
     # 读取脚本内容
-    with open('script.txt', 'r', encoding='utf-8') as f:
+    with open('text.txt', 'r', encoding='utf-8') as f:
         text = f.read()
 
     # 1. 按换行符分割

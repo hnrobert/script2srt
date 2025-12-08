@@ -1,251 +1,43 @@
 1
-00:00:00,000 --> 00:00:04,390
-the first modification is the Integrated Side Awning, A portable and easy-to-use side awning,
+00:00:00,000 --> 00:00:00,828
+Hello world.
 
 2
-00:00:04,890 --> 00:00:08,949
-highly integrated into a compartment with aerodynamic features installed on roof rack,
+00:00:01,828 --> 00:00:07,000
+This is a tool written in a couple of minutes for generating SRT subtitles.
 
 3
-00:00:09,449 --> 00:00:12,895
-allowing adjustment of the awning's extension length at users’ intention.
+00:00:08,000 --> 00:00:14,414
+The python script, text2srt, will read the text and split it into manageable subtitle chunks.
 
 4
-00:00:13,895 --> 00:00:15,311
-It includes buckles, ratchets,
+00:00:15,414 --> 00:00:20,310
+Each chunk will be timed evenly across the total duration of the video.
 
 5
-00:00:15,811 --> 00:00:18,927
-ball lock pins and detent balls to assemble quick release systems,
+00:00:21,310 --> 00:00:28,552
+Assume you want to generate subtitles for a video that has a fixed total duration like 60s for this file,
 
 6
-00:00:19,427 --> 00:00:22,353
-which greatly facilitate safety and ease of use for customers.
+00:00:29,052 --> 00:00:34,224
+meanwhile there are some complex sentences without comma similar to the one
 
 7
-00:00:23,353 --> 00:00:26,941
-If the weather is harsh, optional support poles can ensure awning stability.
+00:00:34,224 --> 00:00:38,983
+you are currently reading in your text that seems too long to display
 
 8
-00:00:27,941 --> 00:00:31,953
-There is Ample room for future modification of a motorized remote-controlled version.
+00:00:38,983 --> 00:00:42,776
+at the same time so you have to split them using AI but
 
 9
-00:00:32,953 --> 00:00:37,107
-the second modification is the Trunk Storage Space Optimization, divided into two parts.
+00:00:42,776 --> 00:00:48,155
+worrying that they may modify some of your contents before you find this tool,
 
 10
-00:00:38,107 --> 00:00:42,308
-One of them is a foldable partition which is extendable and fixed via ratchet adjustment.
+00:00:48,655 --> 00:00:55,414
+this tool may suits you, ensuring every piece of text is arranged properly & naturally in general.
 
 11
-00:00:43,308 --> 00:00:46,518
-it can separate the gap between the trunk and the rear seats better,
-
-12
-00:00:47,018 --> 00:00:51,974
-preventing safety hazards caused by medium or large luggage intruding into passenger seats during travel.
-
-13
-00:00:52,974 --> 00:00:57,883
-The partition boards are connected with ball lock pins that assures pin-in hole assembly between boards,
-
-14
-00:00:58,383 --> 00:01:00,979
-allowing further connections or substitution of boards.
-
-15
-00:01:01,979 --> 00:01:04,481
-The other is two multi-section telescopic poles along
-
-16
-00:01:04,481 --> 00:01:08,352
-with a biodegradable plastic film that covering the trunk surface to prevent dirt.
-
-17
-00:01:09,352 --> 00:01:13,222
-The Poles press against and secure the film by bracing against the trunk interior.
-
-18
-00:01:14,222 --> 00:01:18,518
-Each telescopic pole can be separated into a pair of rods capable of independent extension.
-
-19
-00:01:19,518 --> 00:01:24,946
-If they are Combined with kits featuring similarly designed detent balls, they can achieve corresponding functions.
-
-20
-00:01:25,946 --> 00:01:29,439
-they can turn into Trekking poles when handle heads and tips are attached.
-
-21
-00:01:30,439 --> 00:01:32,705
-When combining all four rods with the partition,
-
-22
-00:01:33,205 --> 00:01:35,140
-a table featuring adjustable table length
-
-23
-00:01:35,140 --> 00:01:38,964
-and height can be assembled using the partition 's ball lock pins for connection.
-
-24
-00:01:39,964 --> 00:01:45,487
-they can also Function as a support pole for reinforcing awning when connected to extension connector heads and tips.
-
-25
-00:01:46,487 --> 00:01:49,319
-Additional to that is A storage compartment enabling stable,
-
-26
-00:01:49,819 --> 00:01:54,350
-steady and separated storage from trunk of long objects such as fishing rods and trekking poles.
-
-27
-00:01:55,350 --> 00:02:00,260
-It Features a symmetrical aerodynamic design and installation position with the compartment with awning,
-
-28
-00:02:00,760 --> 00:02:03,592
-lowing their air resistances throughout the driving process.
-
-29
-00:02:04,592 --> 00:02:06,810
-in the aspect of sustainability considerations,
-
-30
-00:02:07,310 --> 00:02:10,945
-this plan has three key features: applied Aerodynamic and lightweight design,
-
-31
-00:02:11,445 --> 00:02:15,221
-Interchangeability and Standardization of components and wise Material selection
-
-32
-00:02:15,721 --> 00:02:18,317
-In terms of applied Aerodynamic and lightweight design,
-
-33
-00:02:18,817 --> 00:02:20,941
-applying and modifying the aerodynamic layout
-
-34
-00:02:20,941 --> 00:02:25,379
-of storage compartments' surfaces can minimize the additional wind resistance to the vehicles.
-
-35
-00:02:26,379 --> 00:02:31,760
-Both the storage compartments and the telescopic poles can be manufactured using materials that are lightweighted,
-
-36
-00:02:32,260 --> 00:02:36,461
-further decreasing the load of the vehicle or the user when applying these modifications.
-
-37
-00:02:37,461 --> 00:02:39,019
-As for the second characteristic,
-
-38
-00:02:39,519 --> 00:02:43,814
-most components in this scheme have a high degree of interchangeability or standardization.
-
-39
-00:02:44,814 --> 00:02:49,251
-For example, parts of the roof compartments such as awning arms and base quick-release plates,
-
-40
-00:02:49,751 --> 00:02:51,167
-can be symmetrically replaced.
-
-41
-00:02:52,167 --> 00:02:56,604
-The aluminium square tubes and locating pins used for the telescopic poles are standard parts,
-
-42
-00:02:57,104 --> 00:03:01,541
-requiring lower costs to purchase and minimal custom processing (drilling or welding) for use,
-
-43
-00:03:02,041 --> 00:03:06,148
-significantly reducing machining volume and thus environmental impact on manufacturing.
-
-44
-00:03:07,148 --> 00:03:11,255
-Most easily damaged components that are prone to wear due to their function like joints
-
-45
-00:03:11,255 --> 00:03:14,937
-and tips are modularly designed to allow replacement of only the damaged part,
-
-46
-00:03:15,437 --> 00:03:16,805
-reducing pollution and waste.
-
-47
-00:03:17,805 --> 00:03:22,951
-Speaking of the third feature, we have selected materials with lower impacts to the environment, such as ASA.
-
-48
-00:03:23,951 --> 00:03:27,302
-It expected to be used to manufacture compartments with complex shapes,
-
-49
-00:03:27,802 --> 00:03:32,145
-withstanding differing weather conditions and maintain physical strength regardless of time.
-
-50
-00:03:33,145 --> 00:03:36,496
-Compared to the complex systematic processing of metal or carbon fibre,
-
-51
-00:03:36,996 --> 00:03:39,356
-ASA materials only involve additive manufacturing,
-
-52
-00:03:39,856 --> 00:03:44,765
-resulting in lower overall environmental pollution due to fewer processing steps and raw material costs.
-
-53
-00:03:45,765 --> 00:03:48,645
-support poles are to be manufactured from corrosion-resistant
-
-54
-00:03:48,645 --> 00:03:53,035
-and lightweight metal materials like aluminium alloy thus when assembled into trekking poles,
-
-55
-00:03:53,535 --> 00:03:56,792
-it will be more friendly to user in both maintenance and load aspect.
-
-56
-00:03:57,792 --> 00:04:01,238
-Both materials are sufficient in mechanical strength while being durable,
-
-57
-00:04:01,738 --> 00:04:05,325
-decreasing environmental impact by less costs for substituting broken parts.
-
-58
-00:04:06,325 --> 00:04:10,573
-This “glamping modification plan” embodies sustainability through its modular, recyclable,
-
-59
-00:04:11,073 --> 00:04:12,537
-and low-impact design approach.
-
-60
-00:04:13,537 --> 00:04:18,446
-Overall, the plan integrates functionality, safety, and ecological responsibility into a unified system.
-
-61
-00:04:19,446 --> 00:04:23,505
-With consideration on energy efficiency, manufacturing impacts and material lifecycle,
-
-62
-00:04:24,005 --> 00:04:27,357
-this plan offers a glamorous solution that supports outdoor experiences
-
-63
-00:04:27,357 --> 00:04:30,000
-while respecting and preserving the natural environment.
+00:00:56,414 --> 00:01:00,000
+If you find any bug, please report it with an Issue.

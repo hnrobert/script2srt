@@ -1,0 +1,7 @@
+Hello world. This is a tool written in a couple of minutes for generating SRT subtitles.
+
+The python script, text2srt, will read the text and split it into manageable subtitle chunks. Each chunk will be timed evenly across the total duration of the video.
+
+Assume you want to generate subtitles for a video that has a fixed total duration like 60s for this file, meanwhile there are some complex sentences without comma similar to the one you are currently reading in your text that seems too long to display at the same time so you have to split them using AI but worrying that they may modify some of your contents before you find this tool, this tool may suits you, ensuring every piece of text is arranged properly & naturally in general.
+
+If you find any bug, please report it with an Issue.
