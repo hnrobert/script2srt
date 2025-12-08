@@ -40,11 +40,19 @@ jobs:
         run: |
           pyinstaller --onefile text2srt.py
 
+      - name: Rename executable
+        run: |
+          if [ "$RUNNER_OS" == "Windows" ]; then
+            mv dist/text2srt.exe dist/${{ matrix.asset_name }}
+          else
+            mv dist/text2srt dist/${{ matrix.asset_name }}
+          fi
+
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.asset_name }}
-          path: dist/text2srt${{ matrix.os == 'windows-latest' && '.exe' || '' }}
+          path: dist/${{ matrix.asset_name }}
 
   release:
     needs: build
@@ -53,6 +61,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Download artifacts
         uses: actions/download-artifact@v4
@@ -76,8 +86,8 @@ jobs:
           draft: false
           prerelease: ${{ steps.check_branch.outputs.on_main == 'false' }}
           files: |
-            artifacts/text2srt-linux/text2srt
-            artifacts/text2srt-windows.exe/text2srt.exe
-            artifacts/text2srt-macos/text2srt
+            artifacts/text2srt-linux/text2srt-linux
+            artifacts/text2srt-windows.exe/text2srt-windows.exe
+            artifacts/text2srt-macos/text2srt-macos
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
